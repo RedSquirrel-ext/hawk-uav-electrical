@@ -1,0 +1,84 @@
+(footprint "SkyWalker_Pads"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0.2 -5.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "07f4a591-f0a2-44fa-b5ff-8c787d1fd3d5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "SkyWalker_Pads"
+		(at 0.2 -4 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "b07f9347-5414-4955-937d-534a57d004c4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4a3eb6e3-d230-4761-aad2-dcf53b772ae1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fecf4f8d-1377-49fd-a9ba-88a393088bc0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_text user "${REFERENCE}"
+		(at 0.2 -2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "e46e1ca8-c22f-41a9-be11-8dc25236deec")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at 0 0)
+		(size 1.905 1.27)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "9ff6af5a-28ee-4c71-b04b-806a15e93f70")
+	)
+	(pad "2" smd roundrect
+		(at 0 2.3)
+		(size 1.905 1.27)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "60be4910-8cae-42c4-bda3-745fda99ac10")
+	)
+	(embedded_fonts no)
+)

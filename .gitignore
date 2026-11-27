@@ -1,0 +1,33 @@
+# KiCad
+*-backups/
+*.kicad_prl
+fp-info-cache
+*.bak
+*.lck
+~*.lck
+_autosave-*
+*-bak
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+# YOLO models and outputs
+*.pt
+*.onnx
+*_ncnn_model/
+runs/
+*.avi
+*.mp4
+# Flight logs (contain GPS coordinates)
+*.tlog
+*.rlog
+*.bin
+# Local tool config
+.codex/
+.vscode/
