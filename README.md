@@ -63,10 +63,6 @@ I flight-tested the drone in Mission Planner with GPS position hold and automati
 
 Raw telemetry logs aren't published because they contain GPS coordinates of the test sites.
 
-## Lessons learned
-
-- [Mike to fill in, e.g. what changed between the first and second build, what you'd do differently on the power design]
-
 ## License
 
 MIT. See [LICENSE](LICENSE).
