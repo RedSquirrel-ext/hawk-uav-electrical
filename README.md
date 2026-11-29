@@ -4,6 +4,8 @@ Electrical design and integration for a low-cost, mostly 3D-printed autonomous q
 
 > This repo covers **my part of a six-person team project**: the electrical system. The frame, mechanical design and sponsor deliverables belong to the team and aren't included here.
 
+<img src="Images/IMG_3643.HEIC.JPG" alt="Alt text" width="400" />
+
 ## My role
 
 **Head Electrical Engineer** (a role the team assigned), one of three electrical engineers on the team. I owned:
@@ -28,6 +30,7 @@ Electrical design and integration for a low-cost, mostly 3D-printed autonomous q
 pcb/power-distribution/   KiCad project, custom footprints, fabrication Gerbers
 vision/yolo_pi5_detect.py Real-time YOLO detection on the Pi 5 camera with FPS readout
 docs/                     Flight-test summary, images
+Images/                   Some of the Images from the project
 ```
 
 ## Power-distribution PCB
@@ -58,8 +61,6 @@ Run `--help` to see every option (resolution, threshold, recording).
 ## Flight testing
 
 I flight-tested the drone in Mission Planner with GPS position hold and automatic return-to-launch (RTL). For one logged test session, see [`docs/flight-test-summary.md`](docs/flight-test-summary.md).
-
-<!-- TODO: confirm the 30-minute uninterrupted flight log and add it here -->
 
 Raw telemetry logs aren't published because they contain GPS coordinates of the test sites.
 
